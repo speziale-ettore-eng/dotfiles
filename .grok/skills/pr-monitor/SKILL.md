@@ -179,8 +179,8 @@ Example:
 ```
 | PR | Title | SHA | Review | Merge | Required CI |
 |---|---|---|---|---|---|
-| [AIHW/trip#1085](https://github-ap.tesla.com/AIHW/trip/pull/1085) | [TRIPv4] Add an int4e5m3 sanity test. | `67963540` | REVIEW_REQUIRED | MERGEABLE / BLOCKED | Elaboration **green**. Simulation and test-ai-soc **still running**. No required fail. |
-| [autonomy/nn-mlir#13703](https://github-ap.tesla.com/autonomy/nn-mlir/pull/13703) | [TRIPv4d] Augment inner product primary store. | `48350eb9` | REVIEW_REQUIRED | MERGEABLE / BLOCKED | Only required fail: **hw4-hw5-specsim CODE** (`test_hybrid_compile_and_eager` assert_close). Rest of required green. |
+| [acme/compiler#1234](https://github.example.com/acme/compiler/pull/1234) | [parser] Add a nested-tuple sanity test. | `a1b2c3d4` | REVIEW_REQUIRED | MERGEABLE / BLOCKED | Lint **green**. Build and integration-tests **still running**. No required fail. |
+| [infra/harbor#5678](https://github.example.com/infra/harbor/pull/5678) | [registry] Augment the image index store. | `9f8e7d6c` | REVIEW_REQUIRED | MERGEABLE / BLOCKED | Only required fail: **unit-tests CODE** (`test_push_and_pull_roundtrip` assert_equal). Rest of required green. |
 ```
 
 ### Todos
