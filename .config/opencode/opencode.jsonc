@@ -1,0 +1,5 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Paths are not resolved relative to this file, hence the full ~/ paths.
+  "instructions": ["~/.config/opencode/instructions/*.md"],
+}
