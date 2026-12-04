@@ -35,4 +35,4 @@ allow = [
 ]
 
 [plugins]
-enabled = ["tesla"]
+paths = ["~/.tesla/grok/plugins/$GROK_PLUGIN_OS/tesla"]
