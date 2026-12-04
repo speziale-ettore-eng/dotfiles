@@ -162,7 +162,7 @@ fi
 
 case `uname` in
 "Darwin")
-  export PATH="$HOME/Bin:/opt/homebrew/opt/sphinx-doc/bin:$PATH"
+  export PATH="$HOME/Bin:$HOME/.local/bin:/opt/homebrew/opt/sphinx-doc/bin:$PATH"
   ;;
 "Linux")
   export PATH="$HOME/.local/bin:$PATH"
