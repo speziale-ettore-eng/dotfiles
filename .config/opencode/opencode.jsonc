@@ -1,15 +1,18 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  // Paths are not resolved relative to this file, hence the full ~/ paths.
-  "instructions": ["~/.config/opencode/instructions/*.md"],
+  // Paths are not resolved relative to this file, hence the full {env:HOME} paths
+  // (using {env:HOME} instead of ~ works uniformly, including for local plugins).
+  "instructions": ["{env:HOME}/.config/opencode/instructions/*.md"],
+  "skills": ["{env:HOME}/.tesla/opencode/skills"],
+  "plugins": ["{env:HOME}/.tesla/opencode/plugins/tesla"],
   "permissions": [
     // Ask before every change made with the edit, write and patch tools...
     { "action": "edit", "resource": "*", "effect": "ask" },
     // ...except under temporary locations...
-    { "action": "edit", "resource": "~/Tmp/*", "effect": "allow" },
+    { "action": "edit", "resource": "{env:HOME}/Tmp/*", "effect": "allow" },
     { "action": "edit", "resource": "/tmp/*", "effect": "allow" },
     // ...and the Plan agent's plan files.
-    { "action": "edit", "resource": "~/.opencode/plan/*", "effect": "allow" },
+    { "action": "edit", "resource": "{env:HOME}/.opencode/plan/*", "effect": "allow" },
   ],
   "agents": {
     // Agent rules apply after the rules above, so Plan and Explore refuse edits
@@ -17,7 +20,7 @@
     "plan": {
       "permissions": [
         { "action": "edit", "resource": "*", "effect": "deny" },
-        { "action": "edit", "resource": "~/.opencode/plan/*", "effect": "allow" },
+        { "action": "edit", "resource": "{env:HOME}/.opencode/plan/*", "effect": "allow" },
       ],
     },
     "explore": {
