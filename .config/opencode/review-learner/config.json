@@ -1,0 +1,8 @@
+{
+  "promotionThreshold": 4,
+  "debounceMs": 90000,
+  "genericPreferencesPath": "~/.config/opencode/skills/code-review/SKILL.md",
+  "privateConfigPaths": [
+    "~/.tesla/opencode/review-learner/config.json"
+  ]
+}

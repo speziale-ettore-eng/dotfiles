@@ -4,7 +4,10 @@
   // (using {env:HOME} instead of ~ works uniformly, including for local plugins).
   "instructions": ["{env:HOME}/.config/opencode/instructions/*.md"],
   "skills": ["{env:HOME}/.tesla/opencode/skills"],
-  "plugins": ["{env:HOME}/.tesla/opencode/plugins/tesla"],
+  "plugins": [
+    "{env:HOME}/.tesla/opencode/plugins/tesla",
+    "{env:HOME}/Dotfiles/.config/opencode/review-learner",
+  ],
   "permissions": [
     // Ask before every change made with the edit, write and patch tools...
     { "action": "edit", "resource": "*", "effect": "ask" },
